@@ -1,0 +1,74 @@
+{
+  "launchyard_version": "0.1.0",
+  "pack": "default",
+  "pack_version": "0.1.0",
+  "spec": {
+    "title": "Arctic Loom",
+    "slug": "arctic-loom",
+    "genre": "utility",
+    "seed": 637191284,
+    "os_target": "all",
+    "edition": "rust-web",
+    "language": "rust",
+    "components": {
+      "core": {
+        "slot": "core",
+        "id": "dir_organizer",
+        "name": "Directory Organizer",
+        "desc": "Classify files by extension"
+      },
+      "pipeline": {
+        "slot": "pipeline",
+        "id": "dry_run_first",
+        "name": "Dry-Run Guard",
+        "desc": "Preview actions before applying"
+      },
+      "style": {
+        "slot": "style",
+        "id": "soft",
+        "name": "Soft Cards",
+        "desc": "Rounded cards with generous spacing",
+        "extra": {
+          "font": "system-ui, -apple-system, \"Segoe UI\", sans-serif",
+          "pad": "16px",
+          "radius": "14px",
+          "weight": "600"
+        }
+      },
+      "theme": {
+        "slot": "theme",
+        "id": "terminal_mono",
+        "name": "Terminal Mono",
+        "desc": "Lime on charcoal",
+        "extra": {
+          "accent": "#A3E635",
+          "bg": "#111827",
+          "danger": "#F87171",
+          "text": "#E5E7EB"
+        }
+      }
+    },
+    "params": {
+      "hue_shift": -22,
+      "name_max": 48,
+      "notes_limit": 10,
+      "poll_ticks": 4,
+      "tone_shift": -1
+    },
+    "description": "Arctic Loom is a small tool built in Rust for one job: Directory Organizer. Results go through Dry-Run Guard, and nothing on disk changes until you tick the box or pass --apply. It opens in a browser window, also works from the terminal, has no dependencies and is covered by tests."
+  },
+  "fingerprint": "91c327db443824a6e11b3d4bd617abc99cb20a30c6e47305b39a9a8074f43444",
+  "files": [
+    "Cargo.toml",
+    "src/lib.rs",
+    "src/main.rs",
+    "tests/cli.rs",
+    "README.md",
+    "src/gui.rs",
+    "src/app.rs",
+    "assets/index.html",
+    "tests/gui.rs",
+    ".github/workflows/ci.yml"
+  ],
+  "throwaway": false
+}
